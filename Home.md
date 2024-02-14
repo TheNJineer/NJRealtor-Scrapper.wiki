@@ -1,6 +1,7 @@
 Welcome to the NJRealtor-Scrapper wiki!
 
 The Problem:
+
 As a real estate agent in the state of NJ, an investor and a data analyst, I'm highly interested in various amounts of sales
 data this market produces for residential, multi-family and land properties. Fortunately as an agent, the New Jersey Association of Realtors
 aggregate these market statistics and provide them in individual pdfs for all 21 counties and 564 municipalities in New Jersey. Ideally, sifting through the data
@@ -9,6 +10,7 @@ for a few target municipalities every month wouldn't be an issue; after a few cl
 I needed to find a way to properly collect this data to analyze different market statistics to make data-driven decisions. 
 
 The Objective:
+
 Create a process using Python which can automatically log in to my agent portal, download and scrape each pdf for all 564 municipalities, clean and store the data then organize the
 residual pdfs into folders according to their respective counties and municipalities. Store data in Excel and PostgreSQL databases for further analysis.
 Determine the median county's contribution to the state's overall closed sales, the counties which contribute the most to New Jersey's overall closed sales and what percentage do the
